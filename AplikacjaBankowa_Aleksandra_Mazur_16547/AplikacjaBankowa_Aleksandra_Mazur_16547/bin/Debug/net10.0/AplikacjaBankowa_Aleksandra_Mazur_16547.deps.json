@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "AplikacjaBankowa_Aleksandra_Mazur_16547/1.0.0": {
+        "runtime": {
+          "AplikacjaBankowa_Aleksandra_Mazur_16547.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AplikacjaBankowa_Aleksandra_Mazur_16547/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
